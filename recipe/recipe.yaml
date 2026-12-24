@@ -1,6 +1,6 @@
 context:
   name: libvpl
-  version: "2.16.0"
+  version: "2.18.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/intel/libvpl/archive/refs/tags/v${{ version }}.zip
-  sha256: 0b2ee8da8b9ef07ed4b52bf9ddee05008ec999b7c3c41944d7a9f804631c398e
+  sha256: cd9408287ce99b327414af6961982e274394b3adf17fb67bf7c1f46b140dea43
 
 build:
   skip:
